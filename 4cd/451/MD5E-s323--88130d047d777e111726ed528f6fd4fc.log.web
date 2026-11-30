@@ -1,0 +1,4 @@
+1796053775s 1 https://dandiarchive.s3.amazonaws.com/zarr/fde3791b-00ef-42b9-89a8-cd8f82fd8e70/extensions/amplitude_scalings/amplitude_scalings/.zarray?versionId=p5jevV6JuRzPhcYgq3.d4T74rNnjuXQX
+1796053775s 1 https://api.dandiarchive.org/api/zarr/fde3791b-00ef-42b9-89a8-cd8f82fd8e70/files?prefix=extensions%2Famplitude_scalings%2Famplitude_scalings%2F.zarray&download=true
+1796053801s 1 https://dandiarchive.s3.amazonaws.com/zarr/fde3791b-00ef-42b9-89a8-cd8f82fd8e70/extensions/spike_amplitudes/amplitudes/.zarray?versionId=zBlwkgzXS_luKimPGmaCB3nUN0cAbZ5R
+1796053801s 1 https://api.dandiarchive.org/api/zarr/fde3791b-00ef-42b9-89a8-cd8f82fd8e70/files?prefix=extensions%2Fspike_amplitudes%2Famplitudes%2F.zarray&download=true

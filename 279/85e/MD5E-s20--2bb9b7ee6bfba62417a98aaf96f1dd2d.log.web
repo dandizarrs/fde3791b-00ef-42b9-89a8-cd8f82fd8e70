@@ -1,0 +1,4 @@
+1796053800s 1 https://dandiarchive.s3.amazonaws.com/zarr/fde3791b-00ef-42b9-89a8-cd8f82fd8e70/extensions/quality_metrics/runtime_s/.zattrs?versionId=RSZOJWOB0n8zmvepjOneXYdSwgjmtIS8
+1796053800s 1 https://api.dandiarchive.org/api/zarr/fde3791b-00ef-42b9-89a8-cd8f82fd8e70/files?prefix=extensions%2Fquality_metrics%2Fruntime_s%2F.zattrs&download=true
+1796053804s 1 https://dandiarchive.s3.amazonaws.com/zarr/fde3791b-00ef-42b9-89a8-cd8f82fd8e70/extensions/template_metrics/runtime_s/.zattrs?versionId=ShZwB_X9VjKTldcxa3.Zsh_ybaRD2Q9U
+1796053804s 1 https://api.dandiarchive.org/api/zarr/fde3791b-00ef-42b9-89a8-cd8f82fd8e70/files?prefix=extensions%2Ftemplate_metrics%2Fruntime_s%2F.zattrs&download=true
